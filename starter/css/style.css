@@ -75,17 +75,3 @@ h3 {
   color: #1c2a36;
   background-color: #ffd23f;
 }
-
-main {
-  padding: 32px 24px;
-}
-
-.product-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-}
-
-.product-card {
-  
-}
